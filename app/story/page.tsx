@@ -5,15 +5,15 @@ export default function StoryPage() {
     <>
       <Header />
       <div style={{ width: "100%", height: "1px", background: "#E9E6E6" }} />
-      <main dir="rtl" style={{ maxWidth: "800px", margin: "0 auto", padding: "60px 24px 100px" }}>
+      <main dir="rtl" style={{ maxWidth: "800px", margin: "0 auto", padding: "40px 20px 80px", background: "#FFFFFF" }}>
         <a href="/" style={{ fontSize: "14px", color: "#0D6F76" }}>بازگشت به خانه</a>
-        <h1 className="text-[36px] font-black text-black" style={{ marginTop: "16px", lineHeight: "1.8" }}>
+        <h1 className="text-[28px] md:text-[36px] font-black text-black" style={{ marginTop: "16px", lineHeight: "1.8" }}>
           تراکم
         </h1>
         <p className="text-[14px] font-normal text-[#514F4F]" style={{ marginTop: "8px" }}>
           نویسنده: حسنیه علی‌محمدی • حدود ۵ دقیقه مطالعه
         </p>
-        <div className="text-[18px] font-normal text-black" style={{ marginTop: "32px", lineHeight: "2.2", whiteSpace: "pre-line" }}>
+        <div className="text-[17px] md:text-[18px] font-normal text-black" style={{ marginTop: "32px", lineHeight: "2.2", whiteSpace: "pre-line" }}>
 {`خونه شلوغ بود. بیشتر از شلوغ بودن، واژه‌ی متراکم رو دوست دارم. آره، متراکم بود. فکر کنم تو هر ۳ مترمربع یک نفر تراکم داشتیم. گاهی این سرانه‌ی تراکم به ۲ یا ۳ نفر افزایش پیدا می‌کرد. داشتم به سمت تراکم پایین خونه می‌رفتم که دخترخاله‌م تو راهرو صدا زد: نگین بیا اینجا. در اتاق مامان‌بابا رو باز کرد و گفت: وای، این دیوارکوب سبزرنگت چه حس آرامش خوبی داره. لبخند آرومی زدم و گفتم: اوهوم، حس خوبی می‌ده.
 
 من خیلی دوستش دارم، یه‌دونه‌م برام بباف دیگه خسیس.

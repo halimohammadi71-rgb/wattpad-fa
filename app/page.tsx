@@ -20,9 +20,9 @@ export default function Home() {
       <p className="text-[20px] font-normal text-[#000000] mt-4 mb-4 w-[400px] leading-2.4">
         هر داستانی خواننده‌اش را پیدا می‌کند، داستان تو هم خواننده‌اش را همین‌جا پیدا می‌کند.
       </p>
-      <div className="w-[232px] h-[65px] bg-[#000000] rounded-[45px] flex items-center justify-center cursor-pointer">
+      <a href="/story" className="w-[232px] h-[65px] bg-[#000000] rounded-[45px] flex items-center justify-center cursor-pointer" style={{ textDecoration: "none" }}>
         <span className="text-[18px] text-[#FFFFFF]">شروع کنید</span>
-      </div>
+      </a>
       <p className="w-[232px] text-[16px] text-black text-center whitespace-nowrap">
         قبلاً حساب کاربری دارید؟ <span className="underline cursor-pointer">وارد شوید</span>
       </p>
