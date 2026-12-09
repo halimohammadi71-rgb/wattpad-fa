@@ -5,80 +5,131 @@ export default function Home() {
    {/* بخش ۱: Header - 1440x69 - #FFFFFF */}
 <Header />
 
- {/* بخش ۲: Hero - 1440x1060 - #FCECD9 */}
+{/* بخش ۲: Hero - 1440x1060 - #FCECD9 */}
 <section className="w-full bg-[#FCECD9] relative overflow-hidden">
-  <div dir="rtl" className="max-w-[1440px] h-[1060px] mx-auto pl-6 pr-20 flex items-start pt-32">
-    {/* متن سمت راست */}
-    <div className="w-[600px] flex flex-col items-start gap-5 relative z-20">
-      <h1 className="text-[52px] leading-[1.4] font-black text-black">
-  داستانت را
-  <br />
-  بنویس، دنیایت را
-  <br />
-  پیدا کن
-</h1>
-      <p className="text-[20px] font-normal text-[#000000] mt-4 mb-4 w-[400px] leading-2.4">
+  <div dir="rtl" className="max-w-[1440px] mx-auto px-6 md:pl-6 md:pr-20 flex flex-col md:flex-row md:items-start items-center pt-10 md:pt-32 h-auto md:h-[1060px]">
+    {/* متن هیرو - موبایل راست‌چین */}
+    <div className="w-full md:w-[600px] flex flex-col items-start gap-4 md:gap-5 relative z-20 text-right">
+      <h1 className="text-[32px] md:text-[52px] leading-[1.6] md:leading-[1.4] font-black text-black text-right">
+        داستانت را
+        <br />
+        بنویس، دنیایت را
+        <br />
+        پیدا کن
+      </h1>
+      <p className="text-[16px] md:text-[20px] font-normal text-[#000000] mt-2 md:mt-4 mb-2 md:mb-4 w-full max-w-[340px] md:w-[400px] md:max-w-none leading-[2.2] md:leading-[2.4] text-right">
         هر داستانی خواننده‌اش را پیدا می‌کند، داستان تو هم خواننده‌اش را همین‌جا پیدا می‌کند.
       </p>
-      <a href="/story" className="w-[232px] h-[65px] bg-[#000000] rounded-[45px] flex items-center justify-center cursor-pointer" style={{ textDecoration: "none" }}>
+      <a href="/story" className="w-full max-w-[340px] md:w-[232px] md:max-w-none h-[56px] md:h-[65px] bg-[#000000] rounded-[45px] flex items-center justify-center cursor-pointer" style={{ textDecoration: "none" }}>
         <span className="text-[18px] text-[#FFFFFF]">شروع کنید</span>
       </a>
-      <p className="w-[232px] text-[16px] text-black text-center whitespace-nowrap">
+      <p className="w-full max-w-[340px] md:w-[232px] md:max-w-none text-[14px] md:text-[16px] text-black text-center whitespace-nowrap font-bold" style={{ marginTop: "2px", marginBottom: "4px" }}>
         قبلاً حساب کاربری دارید؟ <span className="underline cursor-pointer">وارد شوید</span>
       </p>
-    </div>
-  </div>
-  <img src="/images/Home-Secondary.png" alt="home secondary" style={{ width: "52%", maxWidth: "850px", height: "auto", display: "block", position: "absolute", left: 0, top: "30%", transform: "translateY(-50%) scaleX(-1)", zIndex: 10 }} />
- <div style={{ width: "327px", height: "102px", background: "#FFFFFF", borderRadius: "16px", position: "absolute", left: "220px", top: "22%", zIndex: 20, boxShadow: "0 10px 30px rgba(0,0,0,0.12)", padding: "12px 14px" }}>
-  <div dir="rtl" className="w-full h-full flex items-start justify-between">
-    <div className="flex items-start gap-2">
-      <img src="/images/profile-card-1.png" alt="profile" className="w-[36px] h-[36px] rounded-full object-cover block" />
-      <div className="flex flex-col gap-2 mt-[6px]">
-        <span className="text-[13px] font-bold text-black">رویای خیس</span>
-        <span className="text-[12px] text-[#000000] leading-[1.6]">از شوخی و مزاح تا جدایی<br />تو دو پاراگراف؟</span>
+      {/* دانلود فقط موبایل - کنار هم */}
+      <div dir="rtl" className="flex md:hidden flex-row w-full max-w-[300px] self-center gap-5" style={{ marginTop: "16px" }}>
+        <a href="#" className="flex-1 h-[48px] flex items-center justify-center gap-2" style={{ background: "#000000", borderRadius: "5px", border: "1px solid #AFADAD", textDecoration: "none" }}>
+          <span className="text-[11px] font-normal text-[#FFFFFF] whitespace-nowrap">دریافت از</span>
+          <img src="/images/Cafebazaar-Logo 1.svg" alt="bazaar" style={{ height: "28px", width: "auto", display: "block" }} />
+        </a>
+        <a href="#" className="flex-1 h-[48px] flex items-center justify-center gap-1" style={{ background: "#000000", borderRadius: "5px", border: "1px solid #AFADAD", textDecoration: "none" }}>
+          <span className="text-[11px] font-normal text-[#FFFFFF] whitespace-nowrap">دریافت از</span>
+          <span className="text-[15px] font-bold text-[#FFFFFF] whitespace-nowrap">گوگل‌پلی</span>
+          <img src="/images/google-play.png" alt="play" style={{ height: "26px", width: "auto", display: "block" }} />
+        </a>
       </div>
     </div>
-    <div className="flex flex-col items-center gap-1 mt-[25px] ml-[6px]">
-  <img src="/images/heart-3510.svg" alt="heart" className="w-[18px] h-[18px] block" />
-  <span className="text-[12px] font-normal text-black">113</span>
-</div>
-  </div>
-</div>
-<div style={{ width: "329px", height: "87px", background: "#FFFFFF", borderRadius: "18px", position: "absolute", left: "90px", top: "33%", zIndex: 20, boxShadow: "0 10px 30px rgba(0,0,0,0.12)", padding: "12px 14px" }}>
-  <div dir="rtl" className="w-full h-full flex items-start justify-between">
-    <div className="flex items-start gap-2">
-      <img src="/images/profile-card-2.png" alt="profile" className="w-[36px] h-[36px] rounded-full object-cover block" />
-      <div className="flex flex-col gap-2 mt-[3px]">
-        <span className="text-[13px] font-bold text-black">فصل بی‌پایان</span>
-        <span className="text-[12px] text-[#000000]">چی تو واتپد؟ (من عاشقشم)</span>
+    {/* عکس فقط موبایل - زیر متن + 2 باکس */}
+<div className="md:hidden relative mt-8 mx-auto" style={{ direction: "ltr", overflow: "visible", width: "calc(100% + 48px)", maxWidth: "500px", marginTop: "15px", marginBottom: "110px" }}>
+ <img src="/images/Home-Secondary.png" alt="home secondary" style={{ width: "100%", height: "auto", display: "block", transform: "scaleX(-1) scale(1.5)", transformOrigin: "top center" }} />
+  {/* باکس بالایی موبایل - وسط‌چین */}
+  <div style={{ position: "absolute", left: "50%", transform: "translateX(-50%)", top: "12%", width: "230px", background: "#FFFFFF", borderRadius: "12px", zIndex: 20, boxShadow: "0 10px 30px rgba(0,0,0,0.12)", padding: "8px 10px" }}>
+    <div dir="rtl" className="w-full h-full flex items-start justify-between">
+      <div className="flex items-start gap-2">
+        <img src="/images/profile-card-1.png" alt="profile" className="w-[28px] h-[28px] rounded-full object-cover block" />
+        <div className="flex flex-col gap-1 mt-[2px]">
+          <span className="text-[11px] font-bold text-black">رویای خیس</span>
+          <span className="text-[11px] text-[#000000] leading-[1.6]">از شوخی و مزاح تا جدایی تو دو پاراگراف؟</span>
+        </div>
+      </div>
+      <div className="flex flex-col items-center gap-1 mt-[4px] ml-[4px]">
+        <img src="/images/heart-3510.svg" alt="heart" className="w-[16px] h-[16px] block" />
+        <span className="text-[11px] font-normal text-black">113</span>
       </div>
     </div>
-    <div className="flex flex-col items-center gap-1 mt-[18px] ml-[6px]">
-  <img src="/images/heart-3510.svg" alt="heart" className="w-[18px] h-[18px] block" />
-  <span className="text-[12px] font-normal text-black">95</span>
-</div>
   </div>
-</div>
-{/* اسلایدر روی موج - 7 کارت + تیتر پرطرفدارها */}
-<div style={{ position: "absolute", bottom: "60px", left: 0, right: 0, zIndex: 30, display: "flex", flexDirection: "column", alignItems: "center", gap: "14px" }}>
- <div dir="rtl" style={{ width: "1281px", maxWidth: "90%", display: "flex", justifyContent: "flex-start", boxSizing: "border-box", paddingRight: "8px" }}>
-    <span className="text-[32px] font-bold text-black">پرطرفدارها</span>
-  </div>
-  <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: "14px" }}>
-    <img src="/images/slider-popular/slide-1.png" alt="slide 1" style={{ width: "171px", height: "268px", borderRadius: "10px", objectFit: "cover", display: "block" }} />
-    <img src="/images/slider-popular/slide-2.png" alt="slide 2" style={{ width: "171px", height: "268px", borderRadius: "10px", objectFit: "cover", display: "block" }} />
-    <img src="/images/slider-popular/slide-3.png" alt="slide 3" style={{ width: "171px", height: "268px", borderRadius: "10px", objectFit: "cover", display: "block" }} />
-    <img src="/images/slider-popular/slide-4.png" alt="slide 4" style={{ width: "171px", height: "268px", borderRadius: "10px", objectFit: "cover", display: "block" }} />
-    <img src="/images/slider-popular/slide-5.png" alt="slide 5" style={{ width: "171px", height: "268px", borderRadius: "10px", objectFit: "cover", display: "block" }} />
-    <img src="/images/slider-popular/slide-6.png" alt="slide 6" style={{ width: "171px", height: "268px", borderRadius: "10px", objectFit: "cover", display: "block" }} />
-<div style={{ position: "relative", width: "171px", height: "268px" }}>
-  <img src="/images/slider-popular/slide-7.png" alt="slide 7" style={{ width: "171px", height: "268px", borderRadius: "10px", objectFit: "cover", display: "block" }} />
-      <div style={{ width: "40px", height: "40px", background: "#FFFFFF", borderRadius: "50%", position: "absolute", left: "-20px", top: "50%", transform: "translateY(-50%)", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 15px rgba(0,0,0,0.2)" }}>
-        <img src="/images/wp-chevron-down.svg" alt="next" style={{ width: "18px", height: "18px", display: "block", transform: "rotate(90deg)" }} />
+  {/* باکس پایینی موبایل - وسط‌چین */}
+  <div style={{ position: "absolute", left: "50%", transform: "translateX(-50%)", top: "52%", width: "230px", background: "#FFFFFF", borderRadius: "12px", zIndex: 20, boxShadow: "0 10px 30px rgba(0,0,0,0.12)", padding: "8px 10px" }}>
+    <div dir="rtl" className="w-full h-full flex items-start justify-between">
+      <div className="flex items-start gap-2">
+        <img src="/images/profile-card-2.png" alt="profile" className="w-[28px] h-[28px] rounded-full object-cover block" />
+        <div className="flex flex-col gap-1 mt-[2px]">
+          <span className="text-[11px] font-bold text-black">فصل بی‌پایان</span>
+          <span className="text-[11px] text-[#000000]">چی تو واتپد؟ (من عاشقشم)</span>
+        </div>
+      </div>
+      <div className="flex flex-col items-center gap-1 mt-[4px] ml-[4px]">
+        <img src="/images/heart-3510.svg" alt="heart" className="w-[16px] h-[16px] block" />
+        <span className="text-[11px] font-normal text-black">95</span>
       </div>
     </div>
   </div>
 </div>
+</div>
+
+  {/* عکس + باکس‌ها فقط دسکتاپ */}
+  <img src="/images/Home-Secondary.png" alt="home secondary" className="hidden md:block" style={{ width: "52%", maxWidth: "850px", height: "auto", position: "absolute", left: 0, top: "30%", transform: "translateY(-50%) scaleX(-1)", zIndex: 10 }} />
+  <div className="hidden md:block" style={{ width: "327px", height: "102px", background: "#FFFFFF", borderRadius: "16px", position: "absolute", left: "220px", top: "22%", zIndex: 20, boxShadow: "0 10px 30px rgba(0,0,0,0.12)", padding: "12px 14px" }}>
+    <div dir="rtl" className="w-full h-full flex items-start justify-between">
+      <div className="flex items-start gap-2">
+        <img src="/images/profile-card-1.png" alt="profile" className="w-[36px] h-[36px] rounded-full object-cover block" />
+        <div className="flex flex-col gap-2 mt-[6px]">
+          <span className="text-[13px] font-bold text-black">رویای خیس</span>
+          <span className="text-[12px] text-[#000000] leading-[1.6]">از شوخی و مزاح تا جدایی<br />تو دو پاراگراف؟</span>
+        </div>
+      </div>
+      <div className="flex flex-col items-center gap-1 mt-[25px] ml-[6px]">
+        <img src="/images/heart-3510.svg" alt="heart" className="w-[18px] h-[18px] block" />
+        <span className="text-[12px] font-normal text-black">113</span>
+      </div>
+    </div>
+  </div>
+  <div className="hidden md:block" style={{ width: "329px", height: "87px", background: "#FFFFFF", borderRadius: "18px", position: "absolute", left: "90px", top: "33%", zIndex: 20, boxShadow: "0 10px 30px rgba(0,0,0,0.12)", padding: "12px 14px" }}>
+    <div dir="rtl" className="w-full h-full flex items-start justify-between">
+      <div className="flex items-start gap-2">
+        <img src="/images/profile-card-2.png" alt="profile" className="w-[36px] h-[36px] rounded-full object-cover block" />
+        <div className="flex flex-col gap-2 mt-[3px]">
+          <span className="text-[13px] font-bold text-black">فصل بی‌پایان</span>
+          <span className="text-[12px] text-[#000000]">چی تو واتپد؟ (من عاشقشم)</span>
+        </div>
+      </div>
+      <div className="flex flex-col items-center gap-1 mt-[18px] ml-[6px]">
+        <img src="/images/heart-3510.svg" alt="heart" className="w-[18px] h-[18px] block" />
+        <span className="text-[12px] font-normal text-black">95</span>
+      </div>
+    </div>
+  </div>
+
+  {/* اسلایدر - گوشی اسکرول افقی، دسکتاپ وسط‌چین */}
+  <div className="relative md:absolute left-0 right-0 z-30 flex flex-col items-center gap-[14px] mt-[100px] md:mt-0 md:bottom-[60px] pb-4 md:pb-0">
+    <div dir="rtl" className="w-full md:w-[1281px] md:max-w-[90%] flex justify-start px-4 md:px-2" style={{ boxSizing: "border-box", paddingRight: "8px" }}>
+      <span className="text-[20px] md:text-[32px] font-bold text-black">پرطرفدارها</span>
+    </div>
+    <div dir="rtl" className="w-full md:w-auto flex flex-row justify-start md:justify-center items-center gap-[12px] md:gap-[14px] overflow-x-auto md:overflow-visible px-4 md:px-0 pb-2 md:pb-0" style={{ display: "flex", flexDirection: "row", flexWrap: "nowrap", scrollbarWidth: "none" }}>
+      <img src="/images/slider-popular/slide-1.png" alt="slide 1" className="w-[130px] h-[200px] md:w-[171px] md:h-[268px] shrink-0" style={{ borderRadius: "10px", objectFit: "cover", display: "block" }} />
+      <img src="/images/slider-popular/slide-2.png" alt="slide 2" className="w-[130px] h-[200px] md:w-[171px] md:h-[268px] shrink-0" style={{ borderRadius: "10px", objectFit: "cover", display: "block" }} />
+      <img src="/images/slider-popular/slide-3.png" alt="slide 3" className="w-[130px] h-[200px] md:w-[171px] md:h-[268px] shrink-0" style={{ borderRadius: "10px", objectFit: "cover", display: "block" }} />
+      <img src="/images/slider-popular/slide-4.png" alt="slide 4" className="w-[130px] h-[200px] md:w-[171px] md:h-[268px] shrink-0" style={{ borderRadius: "10px", objectFit: "cover", display: "block" }} />
+      <img src="/images/slider-popular/slide-5.png" alt="slide 5" className="w-[130px] h-[200px] md:w-[171px] md:h-[268px] shrink-0" style={{ borderRadius: "10px", objectFit: "cover", display: "block" }} />
+      <img src="/images/slider-popular/slide-6.png" alt="slide 6" className="w-[130px] h-[200px] md:w-[171px] md:h-[268px] shrink-0" style={{ borderRadius: "10px", objectFit: "cover", display: "block" }} />
+      <div className="relative w-[130px] h-[200px] md:w-[171px] md:h-[268px] shrink-0">
+        <img src="/images/slider-popular/slide-7.png" alt="slide 7" className="w-full h-full" style={{ borderRadius: "10px", objectFit: "cover", display: "block" }} />
+        <div style={{ width: "40px", height: "40px", background: "#FFFFFF", borderRadius: "50%", position: "absolute", left: "-20px", top: "50%", transform: "translateY(-50%)", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 15px rgba(0,0,0,0.2)" }}>
+          <img src="/images/wp-chevron-down.svg" alt="next" style={{ width: "18px", height: "18px", display: "block", transform: "rotate(90deg)" }} />
+        </div>
+      </div>
+    </div>
+  </div>
   <img src="/images/hero-wave.svg" alt="hero wave" style={{ width: "100%", display: "block", position: "absolute", bottom: 0, left: 0, transform: "scaleX(-1)" }} />
 </section>
 

@@ -1,7 +1,7 @@
 export default function Header() {
   return (
-   <header className="w-full bg-[#FFFFFF] relative z-50" style={{ minHeight: "69px", display: "flex", alignItems: "center" }}>
-      <div dir="rtl" className="w-full  flex items-center justify-between gap-2 px-4 py-2" style={{ boxSizing: "border-box" }}>
+    <header className="w-full bg-[#FFFFFF] relative z-50 h-[59px] md:h-[69px]" style={{ display: "flex", alignItems: "center" }}>
+      <div dir="rtl" className="w-full flex items-center justify-between gap-2 px-4 md:pl-8 md:pr-4 py-1 md:py-2" style={{ boxSizing: "border-box" }}>
         {/* سمت راست */}
         <div className="flex items-center gap-3" style={{ minWidth: 0 }}>
           <img src="/images/wattpad-logo.svg" alt="logo" style={{ height: "28px", display: "block", flexShrink: 0 }} />
@@ -13,16 +13,21 @@ export default function Header() {
           </div>
         </div>
         {/* سمت چپ */}
-        <div className="flex items-center gap-4" style={{ flexShrink: 0 }}>
+        <div className="flex items-center gap-3 md:gap-6" style={{ flexShrink: 0 }}>
           <div className="hidden md:flex items-center gap-1">
             <span className="text-[14px] font-bold text-black">بنویس</span>
             <img src="/images/wp-chevron-down.svg" alt="down" style={{ width: "16px", height: "16px", display: "block" }} />
           </div>
-          <div style={{ width: "112px", height: "37px", background: "#0D6F76", borderRadius: "30px", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+          <div className="hidden md:flex" style={{ width: "112px", height: "37px", background: "#0D6F76", borderRadius: "30px", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
             <span className="text-[14px] font-bold text-[#FFFFFF]">دانلود برنامه</span>
           </div>
           <span className="hidden md:inline text-[14px] font-bold text-black">ورود</span>
           <span className="hidden md:inline text-[14px] font-bold text-black">ثبت‌نام</span>
+          {/* فقط موبایل */}
+          <img src="/images/search-mobile.svg" alt="search" className="block md:hidden" style={{ width: "24px", height: "24px", flexShrink: 0 }} />
+          <div className="flex md:hidden" style={{ width: "68px", height: "36px", background: "#000000", borderRadius: "30px", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+            <span className="text-[14px] font-bold text-[#FFFFFF]">ورود</span>
+          </div>
         </div>
       </div>
     </header>
