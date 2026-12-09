@@ -30,7 +30,7 @@ export default function Home() {
       <div dir="rtl" className="flex md:hidden flex-row w-full max-w-[300px] self-center gap-5" style={{ marginTop: "16px" }}>
         <a href="#" className="flex-1 h-[48px] flex items-center justify-center gap-2" style={{ background: "#000000", borderRadius: "5px", border: "1px solid #AFADAD", textDecoration: "none" }}>
           <span className="text-[11px] font-normal text-[#FFFFFF] whitespace-nowrap">دریافت از</span>
-          <img src="/images/Cafebazaar-Logo 1.svg" alt="bazaar" style={{ height: "28px", width: "auto", display: "block" }} />
+          <img src="/images/bazzar.svg" alt="bazaar" style={{ height: "28px", width: "auto", display: "block" }} />
         </a>
         <a href="#" className="flex-1 h-[48px] flex items-center justify-center gap-1" style={{ background: "#000000", borderRadius: "5px", border: "1px solid #AFADAD", textDecoration: "none" }}>
           <span className="text-[11px] font-normal text-[#FFFFFF] whitespace-nowrap">دریافت از</span>
